@@ -1,0 +1,43 @@
+{
+  "contract_version": "1.0",
+  "period": "2026-Q4",
+  "organization_id": "XYZ",
+  "intake_context": {
+    "business_model": "B2B SaaS / modular deployments",
+    "target_segment": "Mid-market and enterprise companies",
+    "market_and_regulation": {
+      "geography": ["PL", "EU"],
+      "regulatory_regime": "REGULATED_AI_AND_DATA"
+    },
+    "horizon": "12_MONTHS",
+    "current_strategic_priority": "Scaling deployments while keeping infrastructure costs low",
+    "primary_substitutes": ["closed cloud suites", "manual Excel processes"]
+  },
+  "drivers": [
+    {
+      "id": "D_DEMAND",
+      "type": "DEMAND",
+      "question": "What forces the customer to buy or walk away today?",
+      "focus_areas": ["unit cost", "trust and auditability", "speed to ROI"]
+    },
+    {
+      "id": "D_TECH",
+      "type": "TECHNOLOGY",
+      "question": "What lowers delivery cost or changes how the product is used?",
+      "focus_areas": ["local AI models", "integration standards", "maintenance cost"]
+    },
+    {
+      "id": "D_REG",
+      "type": "REGULATION",
+      "question": "Which formal requirements raise barriers or set a new standard?",
+      "focus_areas": ["AI compliance", "data sovereignty", "B2B certifications"]
+    },
+    {
+      "id": "D_COMP",
+      "type": "COMPETITION_AND_RESOURCES",
+      "question": "Which competitor moves or resource costs shift the balance of power?",
+      "focus_areas": ["vendor consolidation", "specialist availability", "GPU/energy prices"]
+    }
+  ],
+  "allowed_interactions": ["REINFORCES", "CANCELS_OUT", "TENSION"]
+}

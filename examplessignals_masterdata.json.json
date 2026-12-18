@@ -1,0 +1,363 @@
+{
+  "schema_version": "2.0",
+  "dataset_note": "Offline reference mock for testing teleology_swot.py without an LLM API key. Teleology is modeled strictly at the system level.",
+  "system_teleology": {
+    "overall_telos": "The ecosystem is shifting away from opaque, seat-priced cloud monoliths toward auditable, cost-controlled, modular AI systems capable of proving short-term ROI while satisfying tightening compliance mandates.",
+    "dominant_dynamics": [
+      "Local models (T01) and privacy expectations (T05) reinforce each other toward self-hosted or hybrid architectures.",
+      "Stricter AI compliance (T07) and B2B security certifications (T10) reinforce formal procurement gates.",
+      "Outcome-based pricing (T06) and CFO ROI scrutiny (T15) reinforce measurable, KPI-driven adoption."
+    ],
+    "systemic_tensions": [
+      "Local auditability infrastructure costs (T12) offset cloud inference savings (T08).",
+      "Declining trust in closed platforms (T04) collides with hyperscaler suite consolidation (T11).",
+      "Rising compute/energy volatility (T14) and specialist shortages (T13) compete for the same operating budget."
+    ]
+  },
+  "signals": [
+    {
+      "id": "T01",
+      "driver_id": "D_TECH",
+      "statement": "Adoption of local AI models lowers inference costs.",
+      "mechanism": "Model quantization and local engines (on-prem / edge) allow specialized tasks to run without per-token cloud fees.",
+      "horizon": "SHORT_TERM",
+      "evidence_indicators": [
+        "falling GPU cost per million tokens",
+        "rising number of on-premise deployments in B2B"
+      ],
+      "environment_assessment": {
+        "score": 0.80,
+        "rationale": "Increases accessibility and cost efficiency of automation across the environment."
+      },
+      "strategy_impact_assessment": {
+        "score": 0.85,
+        "weight": 0.90,
+        "rationale": "Directly supports technological autonomy and cost optimization in the current XYZ strategy."
+      }
+    },
+    {
+      "id": "T02",
+      "driver_id": "D_TECH",
+      "statement": "Standardization of communication protocols between AI agents.",
+      "mechanism": "Emergence of shared specifications for tool calling and context passing between independent agents.",
+      "horizon": "MEDIUM_TERM",
+      "evidence_indicators": [
+        "adoption of open tool standards by major vendors",
+        "decline in custom adapters inside open-source repositories"
+      ],
+      "environment_assessment": {
+        "score": 0.70,
+        "rationale": "Drives interoperability and shortens the time required to build complex workflows."
+      },
+      "strategy_impact_assessment": {
+        "score": 0.75,
+        "weight": 0.80,
+        "rationale": "Facilitates modular development of the XYZ architecture as part of a larger orchestrator."
+      }
+    },
+    {
+      "id": "T03",
+      "driver_id": "D_TECH",
+      "statement": "Rising complexity of maintaining multi-model data pipelines.",
+      "mechanism": "Diverging model versions, prompts, and data contracts increase the risk of silent quality regressions in production.",
+      "horizon": "SHORT_TERM",
+      "evidence_indicators": [
+        "growing demand for LLM evaluation suites (evals)",
+        "longer debugging cycles for multi-step agents"
+      ],
+      "environment_assessment": {
+        "score": -0.35,
+        "rationale": "Raises the reliability bar and maintenance cost of AI systems in the environment."
+      },
+      "strategy_impact_assessment": {
+        "score": -0.50,
+        "weight": 0.60,
+        "rationale": "Increases maintenance overhead for the XYZ engineering team."
+      }
+    },
+    {
+      "id": "T04",
+      "driver_id": "D_DEMAND",
+      "statement": "Declining trust in closed, unauditable SaaS platforms.",
+      "mechanism": "B2B buyers increasingly reject black boxes lacking visibility into processing logic and data policies.",
+      "horizon": "MEDIUM_TERM",
+      "evidence_indicators": [
+        "auditability questions appearing in RFPs",
+        "growing share of self-hosted options in new deployments"
+      ],
+      "environment_assessment": {
+        "score": 0.55,
+        "rationale": "Opens space for smaller, more transparent vendors."
+      },
+      "strategy_impact_assessment": {
+        "score": 0.70,
+        "weight": 0.80,
+        "rationale": "Strengthens XYZ's positioning as an open, modular solution."
+      }
+    },
+    {
+      "id": "T05",
+      "driver_id": "D_DEMAND",
+      "statement": "Customer expectation for native privacy and data control.",
+      "mechanism": "Security and legal teams block production data from being sent to external models without zero-training guarantees.",
+      "horizon": "SHORT_TERM",
+      "evidence_indicators": [
+        "zero-data-retention clauses in contracts",
+        "deployments of private model instances"
+      ],
+      "environment_assessment": {
+        "score": 0.65,
+        "rationale": "Reinforces demand for architectures that respect data sovereignty."
+      },
+      "strategy_impact_assessment": {
+        "score": 0.80,
+        "weight": 0.90,
+        "rationale": "Aligns with the current XYZ deployment model."
+      }
+    },
+    {
+      "id": "T06",
+      "driver_id": "D_DEMAND",
+      "statement": "Pressure toward outcome-based pricing models.",
+      "mechanism": "Customers resist flat per-seat fees when automation fails to deliver a measurable business outcome.",
+      "horizon": "MEDIUM_TERM",
+      "evidence_indicators": [
+        "KPI-linked contract negotiations",
+        "cancellation of underutilized SaaS seats"
+      ],
+      "environment_assessment": {
+        "score": 0.40,
+        "rationale": "Forces greater transparency around the value delivered by AI tools."
+      },
+      "strategy_impact_assessment": {
+        "score": -0.30,
+        "weight": 0.70,
+        "rationale": "Requires rethinking pricing and SLAs in the current XYZ strategy."
+      }
+    },
+    {
+      "id": "T07",
+      "driver_id": "D_REG",
+      "statement": "Stricter compliance and reporting requirements for AI systems.",
+      "mechanism": "New regulations introduce risk classification, mandatory technical documentation, and human oversight for critical processes.",
+      "horizon": "MEDIUM_TERM",
+      "evidence_indicators": [
+        "mandatory AI impact assessments",
+        "model documentation audits at enterprise clients"
+      ],
+      "environment_assessment": {
+        "score": -0.25,
+        "rationale": "Slows deployment pace and raises formal compliance costs across the sector."
+      },
+      "strategy_impact_assessment": {
+        "score": -0.45,
+        "weight": 0.80,
+        "rationale": "Raises the barrier to entry for new XYZ deployments."
+      }
+    },
+    {
+      "id": "T08",
+      "driver_id": "D_COMP",
+      "statement": "Pressure to cut cloud and inference costs.",
+      "mechanism": "After the experimentation phase, IT budgets shift toward optimizing unit economics per task.",
+      "horizon": "SHORT_TERM",
+      "evidence_indicators": [
+        "AI FinOps cost reviews",
+        "migrating simple tasks to smaller models"
+      ],
+      "environment_assessment": {
+        "score": 0.60,
+        "rationale": "Drives more mature and efficient architectures across the industry."
+      },
+      "strategy_impact_assessment": {
+        "score": 0.75,
+        "weight": 0.85,
+        "rationale": "Current XYZ strategy assumes lightweight, cost-effective deployments."
+      }
+    },
+    {
+      "id": "T09",
+      "driver_id": "D_REG",
+      "statement": "Legal uncertainty around copyright for training data.",
+      "mechanism": "Lawsuits and unsettled case law complicate risk assessment when relying on general-purpose models.",
+      "horizon": "LONG_TERM",
+      "evidence_indicators": [
+        "new lawsuits against model providers",
+        "indemnification clauses in B2B contracts"
+      ],
+      "environment_assessment": {
+        "score": -0.50,
+        "rationale": "Creates regulatory and reputational risk for the entire AI market."
+      },
+      "strategy_impact_assessment": {
+        "score": -0.10,
+        "weight": 0.50,
+        "rationale": "Low direct impact on the current XYZ strategy, though it calls for careful selection of base model providers."
+      }
+    },
+    {
+      "id": "T10",
+      "driver_id": "D_REG",
+      "statement": "Growing importance of security certifications in B2B procurement.",
+      "mechanism": "Procurement teams treat certifications (e.g., ISO 27001, SOC 2) as a hard gate before technical evaluation.",
+      "horizon": "SHORT_TERM",
+      "evidence_indicators": [
+        "excluding uncertified vendors from tenders",
+        "longer security questionnaires"
+      ],
+      "environment_assessment": {
+        "score": 0.35,
+        "rationale": "Raises overall security maturity across the ecosystem."
+      },
+      "strategy_impact_assessment": {
+        "score": -0.35,
+        "weight": 0.60,
+        "rationale": "May slow enterprise sales until formal certifications are obtained."
+      }
+    },
+    {
+      "id": "T11",
+      "driver_id": "D_COMP",
+      "statement": "Consolidation of major cloud providers around closed suites.",
+      "mechanism": "Hyperscalers bundle AI tools directly into existing office and cloud suites, offering discounts for full migration.",
+      "horizon": "MEDIUM_TERM",
+      "evidence_indicators": [
+        "bundling AI tools with existing cloud licenses",
+        "shrinking budgets for standalone point solutions"
+      ],
+      "environment_assessment": {
+        "score": 0.25,
+        "rationale": "Simplifies purchasing for large enterprises seeking a single vendor."
+      },
+      "strategy_impact_assessment": {
+        "score": -0.65,
+        "weight": 0.90,
+        "rationale": "Directly narrows the market space for independent modular solutions."
+      }
+    },
+    {
+      "id": "T12",
+      "driver_id": "D_REG",
+      "statement": "Requirement for full auditability and local data processing.",
+      "mechanism": "Regulations and compliance teams mandate physical control over where data is stored and processed.",
+      "horizon": "MEDIUM_TERM",
+      "evidence_indicators": [
+        "data residency mandates in enterprise agreements",
+        "required model decision logs"
+      ],
+      "environment_assessment": {
+        "score": 0.50,
+        "rationale": "Clarifies market standards and rewards compliance-ready vendors."
+      },
+      "strategy_impact_assessment": {
+        "score": -0.40,
+        "weight": 0.80,
+        "rationale": "Forces additional infrastructure maintenance on either the client side or internally."
+      }
+    },
+    {
+      "id": "T13",
+      "driver_id": "D_COMP",
+      "statement": "Shortage and rising cost of security and architecture specialists.",
+      "mechanism": "High competition for experienced MLOps and AppSec engineers drives up compensation and hiring cycles.",
+      "horizon": "MEDIUM_TERM",
+      "evidence_indicators": [
+        "rising market rates for AI architects",
+        "longer time-to-fill for senior roles"
+      ],
+      "environment_assessment": {
+        "score": -0.40,
+        "rationale": "Slows project delivery pace across the entire sector."
+      },
+      "strategy_impact_assessment": {
+        "score": -0.55,
+        "weight": 0.70,
+        "rationale": "Makes rapid scaling of the XYZ delivery team more difficult."
+      }
+    },
+    {
+      "id": "T14",
+      "driver_id": "D_COMP",
+      "statement": "Volatility in energy and GPU compute pricing in data centers.",
+      "mechanism": "Accelerator supply constraints and rising power bills feed directly into cloud pricing.",
+      "horizon": "SHORT_TERM",
+      "evidence_indicators": [
+        "GPU instance rate fluctuations at major providers",
+        "waitlists for dedicated compute capacity"
+      ],
+      "environment_assessment": {
+        "score": -0.30,
+        "rationale": "Increases operating cost volatility across the ecosystem."
+      },
+      "strategy_impact_assessment": {
+        "score": -0.25,
+        "weight": 0.50,
+        "rationale": "Reduces margin predictability on large deployments."
+      }
+    },
+    {
+      "id": "T15",
+      "driver_id": "D_DEMAND",
+      "statement": "More cautious funding for projects without fast ROI.",
+      "mechanism": "Boards and CFOs require proof of value (PoCs with concrete KPIs) before approving deployment budgets.",
+      "horizon": "SHORT_TERM",
+      "evidence_indicators": [
+        "extended IT budget approval cycles",
+        "more projects halted after the pilot phase"
+      ],
+      "environment_assessment": {
+        "score": -0.15,
+        "rationale": "Curbs experimentation while filtering out low-value projects."
+      },
+      "strategy_impact_assessment": {
+        "score": -0.40,
+        "weight": 0.80,
+        "rationale": "Requires demonstrating fast, quantifiable business value during XYZ deployments."
+      }
+    }
+  ],
+  "interactions": [
+    {
+      "signal_a_id": "T08",
+      "signal_b_id": "T12",
+      "interaction_type": "CANCELS_OUT",
+      "reasoning": "The cost of local infrastructure for auditing (T12) offsets expected cloud savings (T08)."
+    },
+    {
+      "signal_a_id": "T01",
+      "signal_b_id": "T05",
+      "interaction_type": "REINFORCES",
+      "reasoning": "Local models (T01) directly enable native privacy and data control (T05)."
+    },
+    {
+      "signal_a_id": "T02",
+      "signal_b_id": "T03",
+      "interaction_type": "CANCELS_OUT",
+      "reasoning": "Protocol standardization (T02) reduces the complexity of maintaining multi-model pipelines (T03)."
+    },
+    {
+      "signal_a_id": "T04",
+      "signal_b_id": "T11",
+      "interaction_type": "TENSION",
+      "reasoning": "Declining trust in closed platforms (T04) clashes with consolidation around closed suites (T11)."
+    },
+    {
+      "signal_a_id": "T07",
+      "signal_b_id": "T10",
+      "interaction_type": "REINFORCES",
+      "reasoning": "Stricter compliance mandates (T07) drive the importance of security certifications in B2B (T10)."
+    },
+    {
+      "signal_a_id": "T06",
+      "signal_b_id": "T15",
+      "interaction_type": "REINFORCES",
+      "reasoning": "Outcome-based pricing (T06) addresses investor caution seeking fast ROI (T15)."
+    },
+    {
+      "signal_a_id": "T13",
+      "signal_b_id": "T14",
+      "interaction_type": "TENSION",
+      "reasoning": "Rising infrastructure costs (T14) and specialist shortages (T13) compete for the same operating budget."
+    }
+  ]
+}
